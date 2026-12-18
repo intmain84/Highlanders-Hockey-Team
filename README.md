@@ -2,6 +2,8 @@
 
 A website for an ice hockey team from Abu Dhabi. It is one page and it works on mobile and desktop.
 
+Live site: https://highlanders-nine.vercel.app/
+
 ## What is on the page
 
 - Hero block with team statistics
